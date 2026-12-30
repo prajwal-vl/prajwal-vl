@@ -35,9 +35,23 @@
 
 <h2 align="center">My GitHub stats</h2>
 
-<img src="./stats.svg" width="100%" alt="36 public repositories, 29 non-forks, 7 primary languages and 2 stars. TypeScript leads with 11 repositories. 54 active days and a best streak of 3 days in the displayed period." />
+<!-- stats:start -->
+<img src="./stats.svg" width="100%" alt="Public GitHub statistics, top languages and contribution calendar" />
 
-<p align="center"><sub>Public snapshot · 30 December 2026 · <a href="https://github.com/prajwal-vl?tab=overview#year-list-container">View GitHub activity</a></sub></p>
+<p align="center"><sub>Public data through 30 Dec 2026</sub></p>
+
+<h2 align="center">Merged pull requests</h2>
+
+<p align="center"><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aprajwal-vl"><strong>8 merged PRs across 5 public repositories</strong></a></p>
+
+| Repository | Merged | Pull requests |
+| --- | ---: | --- |
+| [webpack/webpack](https://github.com/webpack/webpack) | **2** | [#24711](https://github.com/webpack/webpack/pull/24711) · [#24679](https://github.com/webpack/webpack/pull/24679) |
+| [Prash-2402/Real-Time-Fileless-Malware-Detection](https://github.com/Prash-2402/Real-Time-Fileless-Malware-Detection) | **1** | [#1](https://github.com/Prash-2402/Real-Time-Fileless-Malware-Detection/pull/1) |
+| [prajwal-vl/AI-063-PS-107](https://github.com/prajwal-vl/AI-063-PS-107) | **2** | [#2](https://github.com/prajwal-vl/AI-063-PS-107/pull/2) · [#1](https://github.com/prajwal-vl/AI-063-PS-107/pull/1) |
+| [prajwal-vl/Athene-test-review](https://github.com/prajwal-vl/Athene-test-review) | **2** | [#4](https://github.com/prajwal-vl/Athene-test-review/pull/4) · [#3](https://github.com/prajwal-vl/Athene-test-review/pull/3) |
+| [prajwal-vl/ECHO](https://github.com/prajwal-vl/ECHO) | **1** | [#1](https://github.com/prajwal-vl/ECHO/pull/1) |
+<!-- stats:end -->
 
 <h2 align="center">Selected projects</h2>
 
