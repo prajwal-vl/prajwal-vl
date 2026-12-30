@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<title>Prajwal V L — Full-stack development and applied AI</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101939"/><stop offset=".54" stop-color="#b56c89"/><stop offset=".7" stop-color="#ffb177"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#081529"/><stop offset=".36" stop-color="#0b1930"/><stop offset=".69" stop-color="#101936" stop-opacity="0"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#498897"/><stop offset="1" stop-color="#112945"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="url(#sky)"/>
+<circle cx="926" cy="150" r="94" fill="#ffbc83" opacity=".14"/>
+<circle cx="926" cy="150" r="69" fill="#ffdb99"/>
+<path fill="#684f78" d="M400 160L660 72 751 135 817 118 917 176 1042 129 1072 135 1200 64V210H400Z"/>
+<path fill="#324468" d="M400 90L675 119 760 163 824 143 952 190 1084 120 1200 152V207H400Z"/>
+<path fill="#173350" d="M400 90L683 141 706 139 819 180 907 195 1034 172 1200 100V210H400Z"/>
+<path fill="url(#lake)" d="M0 198H1200V320H0Z"/>
+<g stroke="#ffce91" stroke-width="3" stroke-linecap="round"><path d="M906 203h38" opacity="1.00"/>
+<path d="M888 208h68" opacity="0.96"/>
+<path d="M893 213h29" opacity="0.92"/>
+<path d="M911 218h35" opacity="0.88"/>
+<path d="M914 223h80" opacity="0.85"/>
+<path d="M894 228h56" opacity="0.81"/>
+<path d="M877 233h37" opacity="0.77"/>
+<path d="M885 238h84" opacity="0.73"/>
+<path d="M903 243h83" opacity="0.69"/>
+<path d="M902 248h47" opacity="0.65"/>
+<path d="M882 253h82" opacity="0.62"/>
+<path d="M867 258h106" opacity="0.58"/>
+<path d="M877 263h66" opacity="0.54"/>
+<path d="M894 268h79" opacity="0.50"/>
+<path d="M891 273h121" opacity="0.46"/>
+<path d="M869 278h92" opacity="0.42"/>
+<path d="M857 283h79" opacity="0.38"/>
+<path d="M869 288h127" opacity="0.35"/>
+<path d="M885 293h119" opacity="0.31"/>
+<path d="M880 298h87" opacity="0.27"/>
+<path d="M857 303h126" opacity="0.23"/>
+<path d="M848 308h144" opacity="0.19"/>
+<path d="M861 313h104" opacity="0.15"/>
+<path d="M876 318h122" opacity="0.12"/></g>
+<path fill="#112943" d="M1200 141L1102 181 1027 193 981 198 1150 201 1040 214 1200 220ZM400 130L737 174 787 191 891 199 641 202 834 225 400 242Z"/>
+<path fill="#091b30" d="M400 168L710 223 792 255 899 278 767 285 912 320H400ZM1200 216L1128 238 1051 251 1177 257 1004 297 939 320H1200Z"/>
+<path stroke="#18253e" stroke-width="3" fill="none" d="M773 79q10 -2 16 6q4 -10 15 -11M815 59q7 0 11 5q4 -7 11 -7M832 89q5 0 9 5q3 -6 9 -6"/>
+<rect width="1200" height="320" fill="url(#shade)"/>
+<g font-family="Arial, sans-serif">
+<text x="67" y="91" fill="#77e7d3" font-family="monospace" letter-spacing="3" font-size="22">@prajwal-vl</text>
+<text x="61" y="189" fill="#fffaf2" font-size="92" font-weight="bold" letter-spacing="-4">Prajwal V L</text>
+<text x="67" y="246" fill="#d0e2f4" font-size="32">Full-stack development &amp; applied AI</text>
+</g></g></svg>
