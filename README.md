@@ -1,16 +1,19 @@
-## Hi there 👋
+![Prajwal V L — Full-stack development and applied AI](./banner.svg)
 
-<!--
-**prajwal-vl/prajwal-vl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps that help people make sense of data. My favorite projects start with a question like **how much has a Bengaluru lake changed over time?**
 
-Here are some ideas to get you started:
+### [Jalashaya ↗](https://github.com/prajwal-vl/Jalashaya)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+To explore that question, I use Sentinel-2 satellite images to trace the water’s edge. An interactive map lets you compare lake boundaries across dates and see where the shoreline has moved.
+
+`Python` `FastAPI` `React` `MapLibre GL`
+
+### More projects
+
+| Project | What you can do |
+| --- | --- |
+| **[NammaSeve](https://github.com/prajwal-vl/NammaSeve)** | Find Indian government schemes and check which eligibility criteria you meet. |
+| **[ZeroRot](https://github.com/prajwal-vl/ZeroRot)** | Simulate how storage and transport conditions affect the shelf life of fresh produce. |
+| **[CampusFlow AI+](https://github.com/prajwal-vl/CampusFlow)** | Track coursework deadlines, ask questions about study materials and practice interviews by voice. |
+
+[Browse all repositories →](https://github.com/prajwal-vl?tab=repositories)
