@@ -42,12 +42,13 @@
 
 <h2 align="center">Merged pull requests</h2>
 
-<p align="center"><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aprajwal-vl"><strong>9 merged PRs across 6 public repositories</strong></a></p>
+<p align="center"><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aprajwal-vl"><strong>10 merged PRs across 7 public repositories</strong></a></p>
 
 | Repository | Merged | Pull requests |
 | --- | ---: | --- |
 | [webpack/webpack](https://github.com/webpack/webpack) | **2** | [#24711](https://github.com/webpack/webpack/pull/24711) · [#24679](https://github.com/webpack/webpack/pull/24679) |
 | [apache/ponymail-foal](https://github.com/apache/ponymail-foal) | **1** | [#375](https://github.com/apache/ponymail-foal/pull/375) |
+| [jonvikboi/BriefReady](https://github.com/jonvikboi/BriefReady) | **1** | [#4](https://github.com/jonvikboi/BriefReady/pull/4) |
 | [Prash-2402/Real-Time-Fileless-Malware-Detection](https://github.com/Prash-2402/Real-Time-Fileless-Malware-Detection) | **1** | [#1](https://github.com/Prash-2402/Real-Time-Fileless-Malware-Detection/pull/1) |
 | [prajwal-vl/AI-063-PS-107](https://github.com/prajwal-vl/AI-063-PS-107) | **2** | [#2](https://github.com/prajwal-vl/AI-063-PS-107/pull/2) · [#1](https://github.com/prajwal-vl/AI-063-PS-107/pull/1) |
 | [prajwal-vl/Athene-test-review](https://github.com/prajwal-vl/Athene-test-review) | **2** | [#4](https://github.com/prajwal-vl/Athene-test-review/pull/4) · [#3](https://github.com/prajwal-vl/Athene-test-review/pull/3) |

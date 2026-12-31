@@ -9,9 +9,9 @@
 <text x="25" y="99" font-size="19" fill="#f3edf9" font-weight="400" text-anchor="start">Stars received</text>
 <text x="395" y="99" font-size="21" fill="#82e2de" font-weight="700" text-anchor="end">2</text>
 <text x="25" y="129" font-size="19" fill="#f3edf9" font-weight="400" text-anchor="start">Merged pull requests</text>
-<text x="395" y="129" font-size="21" fill="#82e2de" font-weight="700" text-anchor="end">9</text>
+<text x="395" y="129" font-size="21" fill="#82e2de" font-weight="700" text-anchor="end">10</text>
 <text x="25" y="159" font-size="19" fill="#f3edf9" font-weight="400" text-anchor="start">Repositories with merges</text>
-<text x="395" y="159" font-size="21" fill="#82e2de" font-weight="700" text-anchor="end">6</text>
+<text x="395" y="159" font-size="21" fill="#82e2de" font-weight="700" text-anchor="end">7</text>
 <text x="465" y="35" font-size="23" fill="#ff83ae" font-weight="700" text-anchor="start">Top languages</text>
 <text x="933" y="34" font-size="16" fill="#c2bbd8" font-weight="400" text-anchor="end">Non-fork repos</text>
 <rect x="465.0" y="54" width="181.9" height="13" fill="#78b6ff"/>
@@ -405,8 +405,8 @@
 <rect x="545" y="260" width="8" height="8" rx="1.5" fill="#30293f"/>
 <rect x="545" y="270" width="8" height="8" rx="1.5" fill="#ff8a85"/>
 <rect x="545" y="280" width="8" height="8" rx="1.5" fill="#ffdb83"/>
-<rect x="545" y="290" width="8" height="8" rx="1.5" fill="#30293f"/>
-<text x="650" y="281" font-size="34" fill="#82e2de" font-weight="700" text-anchor="middle">54</text>
+<rect x="545" y="290" width="8" height="8" rx="1.5" fill="#c65a80"/>
+<text x="650" y="281" font-size="34" fill="#82e2de" font-weight="700" text-anchor="middle">55</text>
 <text x="650" y="309" font-size="17" fill="#c2bbd8" font-weight="400" text-anchor="middle">Active days</text>
 <text x="838" y="281" font-size="34" fill="#82e2de" font-weight="700" text-anchor="middle">3</text>
 <text x="838" y="309" font-size="17" fill="#c2bbd8" font-weight="400" text-anchor="middle">Best streak (days)</text>
