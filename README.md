@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=prajwal-vl&amp;label=Profile%20views&amp;color=b74872&amp;style=flat-square" alt="Profile views" />
-  <a href="https://github.com/prajwal-vl?tab=repositories"><img src="https://img.shields.io/badge/Public_repos-37-426f88?style=flat-square" alt="37 public repositories" /></a>
+  <a href="https://github.com/prajwal-vl?tab=repositories"><img src="https://img.shields.io/badge/Public_repos-38-426f88?style=flat-square" alt="38 public repositories" /></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 <!-- stats:start -->
 <img src="./stats.svg" width="100%" alt="Public GitHub statistics, top languages and contribution calendar" />
 
-<p align="center"><sub>Public data through 01 Jan 2027 · <a href="https://github.com/prajwal-vl/prajwal-vl/actions/workflows/profile.yml">Refresh history</a></sub></p>
+<p align="center"><sub>Public data through 02 Jan 2027 · <a href="https://github.com/prajwal-vl/prajwal-vl/actions/workflows/profile.yml">Refresh history</a></sub></p>
 
 <h2 align="center">Merged pull requests</h2>
 
